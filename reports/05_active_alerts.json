@@ -15,7 +15,7 @@
     "reliability_score": 0.548,
     "coverage_caveat": "Standard reporting reliability (0.55). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   },
   {
     "state": "Sokoto",
@@ -33,7 +33,7 @@
     "reliability_score": 0.548,
     "coverage_caveat": "Standard reporting reliability (0.55). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   },
   {
     "state": "Zamfara",
@@ -52,7 +52,7 @@
     "reliability_score": 0.775,
     "coverage_caveat": "Standard reporting reliability (0.77). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   },
   {
     "state": "Kaduna",
@@ -70,7 +70,7 @@
     "reliability_score": 0.58,
     "coverage_caveat": "Standard reporting reliability (0.58). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   },
   {
     "state": "Katsina",
@@ -88,7 +88,7 @@
     "reliability_score": 0.775,
     "coverage_caveat": "Standard reporting reliability (0.77). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   },
   {
     "state": "Borno",
@@ -106,6 +106,6 @@
     "reliability_score": 0.775,
     "coverage_caveat": "Standard reporting reliability (0.77). Forecast represents statistical recurrence risk.",
     "trend": "INCREASING",
-    "alert_timestamp": "2026-12-07T17:37:42.021272"
+    "alert_timestamp": "2026-12-14T23:35:37.496638"
   }
 ]
